@@ -2,7 +2,7 @@
 
 # Titre du film ou de la série: Séquelles de Dragon ball super
 
-Phrase choc : Chichi et Son Goku sont en pleine rupture conjugale, car Goku passe la majeure partie de son temps à se battre plutôt qu'à passer du temps avec Chichi.
+Phrase choc : Á la fin de dragon ball super Chichi et Son Goku sont en pleine rupture conjugale, car Goku passe la majeure partie de son temps à se battre plutôt qu'à passer du temps avec Chichi.
 
 - Type de projet : film
   
@@ -10,56 +10,69 @@ Phrase choc : Chichi et Son Goku sont en pleine rupture conjugale, car Goku pass
 
 ## 1. L'analyse des besoins
 
-### Le public cible
+### Le public cible: 
 
-Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : ...
+Nommer le public cible : Les enfants, les jeunes adultes et les adultes qui on grandi en regardant des animés japonais.
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : Les combats et l'affinité que les personnages ont entre eux.
 
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+-Naruto | Des combats spectaculaires et des relations profondes entre les personnages.|Certains passages sont longs et comportent beaucoup de scènes secondaires.|Mon film met davantage l'accent sur les problèmes conjugaux et les conséquences de la vie de combattant.|
+
+-Bleach |Un univers riche, des personnages charismatiques et des combats impressionnants. ||Les relations amoureuses sont moins développées que les combats.|Mon histoire explore davantage les relations familiales et les émotions.|
+
+
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : ...
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : ...
-- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ...
+- Une phrase (logline : un personnage, un objectif, un obstacle) :  Après des années passées à privilégier les combats, Son Goku risque de perdre Chichi et sa famille, et doit apprendre à faire coexister sa passion pour les arts martiaux avec sa vie familiale.
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Film d'animation japonais d'environ 1 h 30.
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Sérieux, dramatique et émotionnel. Le but est de divertir et de faire réfléchir le public sur l'importance de la famille et des relations amoureuses.
 
 ### Les éléments importants appliqués au projet
 
 <!-- Les 5 éléments importants en audiovisuel : concept et audience, intrigue, personnages, univers, direction cinématographique -->
 
-- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : ...
+- **Le concept et l'audience** : Le film s'adresse aux amateurs de Dragon Ball qui souhaitent découvrir une histoire plus mature, centrée sur les relations humaines. Le format long métrage permet de développer les émotions et les conflits entre les personnages.
 - **L'intrigue** :
-    - La situation de départ : ...
-    - Le déclenchement : ...
-    - Le revirement (plot twist) : ...
-    - La fin : ...
+    - La situation de départ : Après les événements de Dragon Ball Super, Goku continue de consacrer presque tout son temps à l'entraînement et aux combats. Chichi se sent délaissée.
+    - Le déclenchement : Chichi décide de confronter Goku et lui annonce qu'elle ne supporte plus cette situation et quel veut mettre fin a leurs relation si il ne change pas.
+    - Le revirement (plot twist) : Goku réalise que son absence a profondément affecté Chichi lorsqu'il découvre que chichi a commencer fréquenter avec un autre homme en dehors de leurs vie de famille.
+    - La fin : Goku comprend qu'il doit changer ses habitudes et faire davantage de place à sa famille dans sa vie. Il tente de reconstruire sa relation avec Chichi.
+
 - **Le personnage principal** :
-    - Description (physique et psychologique) : ...
-    - Son désir (ce qu'il veut) : ...
-    - Son besoin (ce qu'il lui faut) : ...
-    - Son évolution : ...
-- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
-- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+    - Description (physique et psychologique) : Goku est un Saiyan musclé, aux cheveux noirs en pointes. Il est joyeux, naïf, passionné par les combats et parfois inconscient des conséquences de ses décisions.
+    - Son désir (ce qu'il veut) : Continuer à devenir plus puissant et affronter des adversaires toujours plus forts.
+    - Son besoin (ce qu'il lui faut) : Comprendre l'importance de sa famille et apprendre à lui consacrer du temps.
+    - Son évolution : Il passe d'un combattant qui privilégie constamment l'entraînement à un homme qui comprend ses responsabilités familiales.
+
+- **L'univers** : L'histoire se déroule sur Terre, principalement au domicile de Goku et Chichi, après les événements de Dragon Ball Super. L'univers conserve les éléments fantastiques de Dragon Ball, notamment les Saiyans, les arts martiaux et les pouvoirs surnaturels.
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son :
+- Cadrage : Gros plans sur les visages pour montrer les émotions et plans larges pendant les combats.
+- Éclairage : Couleurs sombres et froides pendant les disputes, couleurs chaudes pendant les moments familiaux.
+- Montage : Rythme lent pendant les scènes dramatiques et rapide pendant les combats.
+- Son : Musique émotionnelle pendant les disputes et musique épique pendant les affrontements.
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Le projet permet aux fans de découvrir une autre facette de Goku, loin des combats habituels. Il met en avant les émotions, les relations familiales et les conséquences des choix personnels, tout en conservant l'univers et l'action de Dragon Ball.
 
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance dramatique et cinématographique.
+    - Quel est le lien avec le projet? :Le bleu et le gris présenter séparément dans différents du film représentent la tristesse et la distance entre Goku et Chichi.
+
+- Typographies (au moins 2 graisses, pour le titre et le générique) :
+- Titre : police épaisse et imposante, comme Bebas Neue Bold.
+- Générique : police simple et élégante, comme Montserrat Regular.
+   
+    - Quel est le lien avec le projet? Le titre doit attirer l'attention et rappeler les affiches de films d'animation, tandis que le générique doit rester facile à lire.
+
+- Ambiance sonore et musique : Musique orchestrale dramatique pour les scènes émotionnelles et musique dynamique pour les combats.
 
 ## 4. Le scénarimage
 
@@ -68,7 +81,7 @@ Insérez l'image ici
 Insérez l'image ici
 
 - Scène 1 : ... (cadrage, éclairage, son)
-- Scène 2 : ...
+- Scène 2 : ... le cepartv parle ravec son ami
 - Scène 3 : ...
 
 ## 5. Le plan de développement
@@ -122,8 +135,8 @@ Insérez l'image ici
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
+- Ce qui rend le projet innovant :Le film présente une facette plus humaine de Goku en explorant les conséquences de sa passion pour les combats sur sa vie familiale.
+- Ce qui le distingue de la concurrence : contrairement aux histoire primcipalememt centrées sur les combats
 - Pourquoi il pourrait attirer des contributeurs : ...
 
 ## 8. Sources et crédits
