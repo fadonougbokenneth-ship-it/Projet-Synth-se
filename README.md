@@ -1,11 +1,12 @@
 # Projet-Synthèse
 
-# Titre du film ou de la série
+# Titre du film ou de la série: Séquelles de Dragon ball super
 
-Phrase choc : ...
+Phrase choc : Chichi et Son Goku sont en pleine rupture conjugale, car Goku passe la majeure partie de son temps à se battre plutôt qu'à passer du temps avec Chichi.
 
-- Type de projet : film ou série (prise de vue réelle ou animation)
-- Auteur : ...
+- Type de projet : film
+  
+- Auteur : Fadonougbo, Kenneth
 
 ## 1. L'analyse des besoins
 
