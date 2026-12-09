@@ -136,8 +136,8 @@ Insérez l'image ici
 ## 7. La conclusion
 
 - Ce qui rend le projet innovant :Le film présente une facette plus humaine de Goku en explorant les conséquences de sa passion pour les combats sur sa vie familiale.
-- Ce qui le distingue de la concurrence : contrairement aux histoire primcipalememt centrées sur les combats
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui le distingue de la concurrence : Contrairement aux histoires principalement centrées sur les combats, ce projet met l'accent sur les relations amoureuses et familiales.
+- Pourquoi il pourrait attirer des contributeurs : Les fans de Dragon Ball pourraient être intéressés par une histoire originale qui explore davantage la personnalité et la vie familiale de Goku ,car dans dragon ball en général chichi a toujours eu des conflits avec Goku sans qu'on ne met vraiment leurs relation au centre de l'animé, donc j'imagine qu'un film acer sur leurs vie parlerais beaucoup aux contributeurs.
 
 ## 8. Sources et crédits
 
