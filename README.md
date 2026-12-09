@@ -80,19 +80,31 @@ Insérez l'image ici
 
 Insérez l'image ici
 
-- Scène 1 : ... (cadrage, éclairage, son)
-- Scène 2 : ... le cepartv parle ravec son ami
-- Scène 3 : ...
+- Scène 1 : La dispute
+- Cadrage : plan rapproché sur Goku et Chichi.
+- Éclairage : lumière froide et sombre.
+- Son : musique triste et dialogues chargés d'émotions.
+
+- Scène 2 : La prise de conscience
+- Cadrage : gros plan sur le visage de Goku.
+- Éclairage : lumière tamisée.
+- Son : musique douce et mélancolique.
+
+- Scène 3 : La réconciliation
+- Cadrage : plan moyen montrant Goku et Chichi ensemble.
+- Éclairage : lumière chaude représentant l'espoir.
+- Son : musique instrumentale apaisante.
+  
 
 ## 5. Le plan de développement
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : 
+- Tâche : 
+- Tâche : 
+- Intervenants : 
+- Livrable de fin de phase : 
 
 ### Production
 
