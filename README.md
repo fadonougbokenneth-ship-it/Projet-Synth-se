@@ -139,11 +139,13 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 |5 $	Remerciements personnalisés sur les réseaux sociaux.|
+| 2 |15 $	Accès à des illustrations exclusives et à la bande-annonce avant sa sortie officielle.  |
+| 3 | 30 $	Accès anticipé au film et nom dans les remerciements du générique. |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+
+- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...):
+- Publier des bandes-annonces et des illustrations sur TikTok, Instagram et YouTube. Cette stratégie permet de rejoindre les amateurs d'animés japonais qui utilisent régulièrement ces plateformes grâce à algorithmes. 
 
 ## 7. La conclusion
 
