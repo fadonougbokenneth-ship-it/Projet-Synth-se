@@ -132,8 +132,8 @@ Insérez l'image ici
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Les fans pourraient ne pas apprécier cette nouvelle direction scénaristique. (Solution : respecter la personnalité originale des personnages.)
+- Risque 2 : Le budget pourrait être insuffisant pour réaliser les animations. (Solution : utiliser des outils d'animation accessibles et réduire les coûts de production.)
 
 ## 6. Le plan de financement
 
