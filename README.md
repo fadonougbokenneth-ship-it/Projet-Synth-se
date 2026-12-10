@@ -103,32 +103,32 @@ Insérez l'image ici
 - Tâche : Écrire le scénario et définir les dialogues.
 - Tâche : Concevoir les personnages et les décors.
 - Tâche : Réaliser le scénarimage.
-- Intervenants : 
-- Livrable de fin de phase : 
+- Intervenants : Scénariste, réalisateur et les concepteurs de personnages.
+- Livrable( rendu)de fin de phase : Scénario final et scénarimage.
 
 ### Production
 
 - Tâche : Réaliser les animations.
 - Tâche : Créer les décors et les effets visuels.
 - Tâche : Enregistrer les voix des personnages.
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Intervenants : Animateurs, illustrateurs, comédiens et réalisateur.
+- Livrable(rendu) de fin de phase : l'ensemble des premières animations assemblées avec les voix des acteurs.
 
 ### Postproduction
 
 - Tâche : Effectuer le montage des scènes.
 - Tâche : Ajouter les effets sonores et la musique.
 - Tâche : Corriger les couleurs et finaliser les animations.
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Intervenants : Monteur, technicien sonore et réalisateur.
+- Livrable(rendu) de fin de phase : Film finalisé.
 
 ### Opération
 
 - Tâche : Publier une bande-annonce.
 - Tâche : Promouvoir le film sur les réseaux sociaux.
 - Tâche : Diffuser le film auprès du public.
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Intervenants : Équipe marketing, réalisateur et distributeur.
+- Livrable(rendu) (ou mesure de succès) : Film diffusé et nombre de vues et de réactions du public.
 
 ### Les risques
 
