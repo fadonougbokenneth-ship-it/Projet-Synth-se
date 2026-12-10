@@ -62,7 +62,7 @@ Le projet permet aux fans de découvrir une autre facette de Goku, loin des comb
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
-![A scenic mountain view](./images/mountain.jpg "Mountain Landscape")
+
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance dramatique et cinématographique.
     - Quel est le lien avec le projet? :Le bleu et le gris présenter séparément dans différents du film représentent la tristesse et la distance entre Goku et Chichi.
