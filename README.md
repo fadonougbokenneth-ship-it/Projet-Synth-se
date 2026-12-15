@@ -89,7 +89,9 @@ Insérez l'image ici
 - Cadrage : plan rapproché sur Goku et Chichi.
 - Éclairage : lumière froide et sombre.
 - Son : musique triste et dialogues chargés d'émotions.
-<img src=media/Titre.jpg width="225">
+
+<img src=media/Scène1.png width="225">
+
 - Scène 2 : La prise de conscience
 - Cadrage : gros plan sur le visage de Goku.
 - Éclairage : lumière tamisée.
