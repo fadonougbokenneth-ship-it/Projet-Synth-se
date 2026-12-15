@@ -72,7 +72,7 @@ Insérez l'image ici
 
 - Typographies (au moins 2 graisses, pour le titre et le générique) :
 - Titre : police épaisse et imposante, comme Bebas Neue Bold.
-- Générique : police simple et élégante, comme Montserrat Regular.
+- Générique : police simple et assez épaisse, comme Montserrat Regular.
    
     - Quel est le lien avec le projet? Le titre doit attirer l'attention et rappeler les affiches de films d'animation, tandis que le générique doit rester facile à lire.
 
