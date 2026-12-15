@@ -62,7 +62,6 @@ Le projet permet aux fans de découvrir une autre facette de Goku, loin des comb
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
-<img src=media/explore_pancarte_lumiere.jpg alt="Une photo de la section de l'exposition dans laquelle l'installation que j'ai choisi se situe." width="225">
 
 <img src=media/Titre.jpg width="225">
 
