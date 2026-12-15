@@ -103,7 +103,8 @@ Insérez l'image ici
 - Cadrage : plan moyen montrant Goku et Chichi ensemble.
 - Éclairage : lumière chaude représentant l'espoir.
 - Son : musique instrumentale apaisante.
-  
+
+<img src=media/Scène3.png width="225">
 
 ## 5. Le plan de développement
 
