@@ -66,7 +66,7 @@ Insérez l'image ici
 
 <img src=media/Titre.jpg width="225">
 
-
+<img src=media/Générique.png width="225">
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance dramatique et cinématographique.
     - Quel est le lien avec le projet? :Le bleu et le gris présenter séparément dans différents du film représentent la tristesse et la distance entre Goku et Chichi.
@@ -89,7 +89,7 @@ Insérez l'image ici
 - Cadrage : plan rapproché sur Goku et Chichi.
 - Éclairage : lumière froide et sombre.
 - Son : musique triste et dialogues chargés d'émotions.
-
+<img src=media/Titre.jpg width="225">
 - Scène 2 : La prise de conscience
 - Cadrage : gros plan sur le visage de Goku.
 - Éclairage : lumière tamisée.
