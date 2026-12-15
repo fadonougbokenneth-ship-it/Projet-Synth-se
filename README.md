@@ -96,6 +96,8 @@ Insérez l'image ici
 - Cadrage : gros plan sur le visage de Goku.
 - Éclairage : lumière tamisée.
 - Son : musique douce et mélancolique.
+  
+<img src=media/Scène2.png width="225">
 
 - Scène 3 : La réconciliation
 - Cadrage : plan moyen montrant Goku et Chichi ensemble.
