@@ -162,4 +162,4 @@ Insérez l'image ici
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : Chatgpt
